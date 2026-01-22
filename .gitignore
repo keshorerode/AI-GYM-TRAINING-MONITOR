@@ -1,0 +1,12 @@
+*.mp4
+*.flv
+*.png
+*.jpg
+*.jpeg
+*.pkl
+__pycache__/
+.venv/
+.venv_backup/
+result/
+extra video/
+*.avi
